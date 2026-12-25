@@ -185,15 +185,3 @@ Togo_Digital_Access/
 Python · Pandas · GeoPandas · Rasterio · Rasterstats · Streamlit · Folium · Plotly
 
 
-## Version renforcée — objectif 90/100
-
-Cette version renforce prioritairement les critères C1 (ergonomie), C2 (analyse et conclusions) et C3 (interactions) :
-- cartes territoriales et carte détaillée des agents Mobile Money ;
-- différenciation visuelle des opérateurs et filtre opérateur ;
-- regroupement des points d'agents pour préserver la fluidité de la carte ;
-- graphiques population × densité Mobile Money, répartition opérateurs et régions ;
-- lecture du score par composante et matrice de décision ;
-- recommandations prudentes et explicites sur les limites d'OpenCelliD ;
-- aucune modification des valeurs des fichiers de données existants.
-
-**Important :** l'objectif de 90/100 est une cible de qualité du dashboard, pas une note garantie par le jury.
